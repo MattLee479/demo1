@@ -740,7 +740,7 @@ transition: transform .25s ease, opacity .2s ease;
   text-decoration: none;
 }
 .credit img {
-  height: 24px;
+  height: 42px;
   width: auto;
   display: block;
 }
@@ -935,5 +935,5 @@ transition: transform .25s ease, opacity .2s ease;
 
 @media (max-width: 480px){
   .footer-bottom{ gap:10px; }
-  .credit img{ height:20px; }
+  .credit img{ height:36px; }
 }
